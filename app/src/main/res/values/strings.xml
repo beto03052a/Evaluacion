@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Evaluacion</string>
+    <string name="estado_broadcast">modo broadcast\n</string>
+</resources>
